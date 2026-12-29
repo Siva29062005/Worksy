@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: worksy
+    runtime: node
+    plan: free
+    rootDir: app
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: worksy-db
+          property: connectionString
+
+databases:
+  - name: worksy-db
+    plan: free
+    databaseName: worksy
+    user: worksy

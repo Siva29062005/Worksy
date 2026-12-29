@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Contact page layout: details, map and form">
+<rect width="800" height="500" rx="12" fill="#fff" stroke="#e5ddd3"/>
+<rect width="800" height="48" rx="12" fill="#f6efe6"/><rect y="30" width="800" height="18" fill="#f6efe6"/>
+<text x="28" y="31" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#6f4e37">Brew &amp; Bean</text>
+<g font-family="Arial,sans-serif" font-size="13" fill="#2b1d14"><text x="520" y="30">Home</text><text x="580" y="30">Menu</text><text x="640" y="30">About</text><text x="705" y="30">Contact</text></g>
+<text x="60" y="100" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#6f4e37">Find us</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#2b1d14"><text x="60" y="140" font-weight="700">Address</text><text x="60" y="162">12 Park Street, Bengaluru</text>
+<text x="60" y="200" font-weight="700">Opening hours</text><text x="60" y="222">Mon – Sun: 8am – 8pm</text>
+<text x="60" y="260" font-weight="700">Phone</text><text x="60" y="282">+91 00000 00000</text></g>
+<rect x="60" y="310" width="300" height="140" rx="10" fill="#f6efe6"/><path d="M60 400 L150 350 L230 390 L360 330" stroke="#c9b8a6" stroke-width="3" fill="none"/><circle cx="230" cy="372" r="9" fill="#6f4e37"/>
+<rect x="440" y="80" width="300" height="370" rx="10" fill="#fff" stroke="#e5ddd3"/>
+<g font-family="Arial,sans-serif" font-size="12" fill="#2b1d14"><text x="464" y="116">Name</text><rect x="464" y="124" width="252" height="34" rx="6" fill="#f6efe6"/>
+<text x="464" y="188">Email</text><rect x="464" y="196" width="252" height="34" rx="6" fill="#f6efe6"/>
+<text x="464" y="260">Message</text><rect x="464" y="268" width="252" height="90" rx="6" fill="#f6efe6"/></g>
+<rect x="464" y="382" width="252" height="40" rx="8" fill="#6f4e37"/><text x="590" y="407" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Send message</text></svg>
