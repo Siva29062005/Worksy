@@ -23,6 +23,9 @@ app.use((_req, res, next) => {
   next()
 })
 
+// Health check for uptime monitors / Render — always 200, no DB dependency.
+app.get('/health', (_req, res) => res.sendStatus(200))
+
 // ---------- helpers ----------
 class HttpError extends Error {
   status: number
