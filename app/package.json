@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "start": "node server/index.ts",
-    "dev:api": "node --watch server/index.ts",
-    "dev:all": "node --watch server/index.ts & vite",
+    "start": "node --env-file-if-exists=.env server/index.ts",
+    "dev:api": "node --watch --env-file-if-exists=.env server/index.ts",
+    "dev:all": "node --watch --env-file-if-exists=.env server/index.ts & vite",
     "check:server": "tsc -p tsconfig.server.json",
     "build": "tsc -b && vite build",
     "lint": "oxlint",

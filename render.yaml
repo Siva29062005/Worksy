@@ -7,13 +7,7 @@ services:
     buildCommand: npm install && npm run build
     startCommand: npm start
     envVars:
+      # Paste your Neon connection string here when Render asks for it during setup
+      # (Neon dashboard -> your project -> Connection string -> "Pooled connection").
       - key: DATABASE_URL
-        fromDatabase:
-          name: worksy-db
-          property: connectionString
-
-databases:
-  - name: worksy-db
-    plan: free
-    databaseName: worksy
-    user: worksy
+        sync: false
